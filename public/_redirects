@@ -1,0 +1,7 @@
+/* Cloudflare Pages routing for the Vaarivana NRI landing page. */
+
+/villas       /            301
+/amenities   /            301
+/nri         /            301
+/location    /            301
+/*           /index.html  200
